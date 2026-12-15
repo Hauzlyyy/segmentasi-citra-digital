@@ -1,0 +1,42 @@
+{
+  "slug": "segmentasi-citra-digital",
+  "category": "Computer Vision",
+  "technologies": ["Python", "OpenCV", "NumPy", "Matplotlib", "scikit-image"],
+  "thumbnail": "assets/social-preview.jpg",
+  "repository": "https://github.com/Hauzlyyy/segmentasi-citra-digital",
+  "locales": {
+    "id": {
+      "title": "Segmentasi Citra Digital",
+      "summary": "Sepuluh teknik segmentasi klasik pada citra sintetis, bunga kembang sepatu, dan dua anak kucing.",
+      "description": "Proyek praktikum Computer Vision yang membandingkan segmentasi berbasis intensitas, tepi, kemiripan wilayah, dan warna. Skrip Python menghasilkan masker biner, panel tahapan, dan gambar akhir untuk membantu menilai pengaruh parameter pada setiap contoh.",
+      "features": [
+        "Otsu global dan ambang Gaussian adaptif pada pencahayaan tak merata",
+        "Deteksi tepi Canny, kontur, masker poligon, dan region growing delapan tetangga",
+        "Segmentasi warna HSV dan kuantisasi K-Means di CIELAB",
+        "GrabCut untuk isolasi subjek dan Watershed untuk pemisahan objek bersentuhan"
+      ]
+    },
+    "en": {
+      "title": "Digital Image Segmentation",
+      "summary": "Ten classical segmentation techniques demonstrated on a synthetic test image, a hibiscus, and two kittens.",
+      "description": "A computer vision lab project comparing segmentation based on intensity, edges, region similarity, and color. The Python scripts produce binary masks, step-by-step panels, and final images to help assess how parameters affect each example.",
+      "features": [
+        "Global Otsu and adaptive Gaussian thresholding under uneven illumination",
+        "Canny edges, contour detection, polygon masking, and eight-neighbor region growing",
+        "HSV color segmentation and CIELAB K-means quantization",
+        "GrabCut for subject isolation and watershed for separating touching objects"
+      ]
+    },
+    "zh-CN": {
+      "title": "数字图像分割",
+      "summary": "用合成测试图像、木槿花和两只幼猫演示十种经典分割技术。",
+      "description": "计算机视觉实验项目比较基于强度、边缘、区域相似性和颜色的分割方法。Python 脚本生成二值掩膜、分步骤图组和最终图像，方便观察不同参数对各个示例的影响。",
+      "features": [
+        "在光照不均时比较全局 Otsu 和自适应高斯阈值法",
+        "Canny 边缘、轮廓检测、多边形掩膜和八邻域区域生长",
+        "HSV 颜色分割和 CIELAB 空间中的 K 均值量化",
+        "用 GrabCut 提取主体，用分水岭分离相接触的对象"
+      ]
+    }
+  }
+}

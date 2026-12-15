@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Digital Image Segmentation</title>
+  <desc id="desc">A sky-blue computer vision banner with an outlined region and a highlighted segmentation mask.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0F172A"/>
+      <stop offset=".62" stop-color="#0C4A6E"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="region" x2="1" y2="1">
+      <stop stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#7DD3FC" stroke-opacity=".20"/>
+    </pattern>
+    <clipPath id="screen">
+      <rect x="824" y="46" width="321" height="248" rx="19"/>
+    </clipPath>
+    <style>
+      @keyframes type-title {
+        from { clip-path: inset(0 100% 0 0); }
+        to { clip-path: inset(0 0 0 0); }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .typed { animation: type-title 1.25s steps(18, end) both; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#background)"/>
+  <path d="M64 82h50" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="750" letter-spacing="-1.5">
+    <text x="61" y="174">DIGITAL IMAGE</text>
+    <text class="typed" x="61" y="251" fill="#7DD3FC">SEGMENTATION</text>
+  </g>
+  <g clip-path="url(#screen)">
+    <path fill="#0F172A" fill-opacity=".64" d="M824 46h321v248H824z"/>
+    <path fill="url(#grid)" d="M824 46h321v248H824z"/>
+    <path d="M984 46v248" stroke="#7DD3FC" stroke-dasharray="5 7" opacity=".56"/>
+    <path d="M871 170l42-65 65 13 47-22 73 48-8 66-72 37-61-30-55 5z" fill="#0284C7" fill-opacity=".32" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M984 115l41-19 73 48-8 66-72 37-34-17z" fill="url(#region)" fill-opacity=".83" stroke="#E0F2FE" stroke-width="2"/>
+    <g fill="#FFFFFF">
+      <circle cx="871" cy="170" r="4"/><circle cx="913" cy="105" r="4"/>
+      <circle cx="1025" cy="96" r="4"/><circle cx="1098" cy="144" r="4"/>
+      <circle cx="1018" cy="247" r="4"/><circle cx="902" cy="222" r="4"/>
+    </g>
+  </g>
+  <rect x="824" y="46" width="321" height="248" rx="19" fill="none" stroke="#7DD3FC" stroke-opacity=".66"/>
+  <path d="M61 294h706" stroke="#7DD3FC" stroke-opacity=".42"/>
+</svg>

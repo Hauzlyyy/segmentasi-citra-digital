@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" role="img" aria-labelledby="title desc">
+  <title id="title">Developed by Ega Maulana Arda Saputra</title>
+  <desc id="desc">Learning, Building, and Exploring Computer Vision.</desc>
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="156" rx="20" fill="url(#background)"/>
+  <path d="M0 126Q210 82 412 130t400 10 388-22v38H0z" fill="#38BDF8" fill-opacity=".30"/>
+  <g text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="600" y="69" fill="#0F172A" font-size="40" font-weight="700">Developed by Ega Maulana Arda Saputra</text>
+    <text x="600" y="109" fill="#0C4A6E" font-size="32">Learning, Building, and Exploring Computer Vision.</text>
+  </g>
+</svg>
