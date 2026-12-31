@@ -12,3 +12,10 @@ Thumbs.db
 *.temp
 *.swp
 *~
+
+# Local notebook inputs and checkpoints
+.ipynb_checkpoints/
+/inspeksi-tutup-kaleng/*.[jJ][pP][gG]
+/inspeksi-tutup-kaleng/*.[jJ][pP][eE][gG]
+/inspeksi-tutup-kaleng/*.[pP][nN][gG]
+/inspeksi-tutup-kaleng/*.[wW][eE][bB][pP]

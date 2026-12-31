@@ -40,6 +40,13 @@
 
 三张测试输入分别是合成图像、木槿花照片和一张有两只幼猫的照片。[Segmentasi Citra.jpeg](Segmentasi%20Citra.jpeg) 是独立的视觉参考，程序不会读取它。输出包括掩膜、中间步骤图组和最终图像。
 
+### 补充练习 · 罐盖检测
+
+打开[检测笔记本](inspeksi-tutup-kaleng/inspeksi_tutup_kaleng.ipynb)，测量罐盖边缘的变形和表面污渍的占比。请自行准备三张 JPG、JPEG、PNG 或 WebP 格式的照片。正文中的示例数据来自校准照片，表格和图表则根据你提供的照片重新生成。
+
+- **Colab** — 选择 **Runtime → Run all**，然后一次上传三张照片。
+- **本地运行** — 安装项目依赖后，运行 `python -m pip install jupyterlab pandas`。将三张照片放在笔记本所在的目录中，启动 `jupyter lab` 并运行所有单元格。
+
 ## 分割方法
 
 阈值分割是一类技术，全局 Otsu 与自适应高斯阈值法分别计数。边缘检测、轮廓检测和多边形掩膜是 `Tugas_2.py` 流程中的不同步骤。
@@ -151,6 +158,7 @@ segmentasi-citra-digital/
 │   └── social-preview.jpg
 ├── docs/portfolio.json        三种语言的作品集元数据
 ├── hasil/                     29 张原始输出图像
+├── inspeksi-tutup-kaleng/     罐盖检测笔记本
 ├── tests/                     测试和原始图像校验和
 ├── *.py                       13 个实验和工具脚本
 ├── *.jpg, *.jpeg, *.png        3 张测试图像和 1 张参考图像
