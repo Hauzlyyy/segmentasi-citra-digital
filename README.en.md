@@ -40,6 +40,13 @@ Segmentation divides an image into regions representing objects, background, or 
 
 The three test inputs are one synthetic image, one hibiscus photograph, and one photograph of two kittens. [Segmentasi Citra.jpeg](Segmentasi%20Citra.jpeg) is an additional visual reference outside the scripts’ input set. Outputs include masks, intermediate panels, and final images.
 
+### Extra exercise · Can lid inspection
+
+Open the [inspection notebook](inspeksi-tutup-kaleng/inspeksi_tutup_kaleng.ipynb) to measure rim deformation and surface stains. Prepare exactly three photos of your own in JPG, JPEG, PNG or WebP format. The text describes calibration photos. Tables and plots use your inputs.
+
+- **Colab** — select **Runtime → Run all** and upload all three photos together.
+- **Local** — after installing the project dependencies, run `python -m pip install jupyterlab pandas`. Place the photos next to the notebook, start `jupyter lab` and run all cells.
+
 ## Segmentation methods
 
 Thresholding is a family of techniques. Global Otsu and adaptive Gaussian thresholding are counted separately. Edge detection, contour detection, and polygon masking are distinct steps in the `Tugas_2.py` pipeline.
@@ -151,6 +158,7 @@ segmentasi-citra-digital/
 │   └── social-preview.jpg
 ├── docs/portfolio.json        Portfolio metadata in three languages
 ├── hasil/                     29 original output images
+├── inspeksi-tutup-kaleng/     Can lid inspection notebook
 ├── tests/                     Tests and original image checksums
 ├── *.py                       13 lab and utility scripts
 ├── *.jpg, *.jpeg, *.png        3 test images and 1 reference image

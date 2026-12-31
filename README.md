@@ -40,6 +40,13 @@ Segmentasi membagi citra menjadi wilayah yang mewakili objek, latar, atau bagian
 
 Tiga citra uji terdiri dari satu citra sintetis, satu foto kembang sepatu, dan satu foto berisi dua anak kucing. [Segmentasi Citra.jpeg](Segmentasi%20Citra.jpeg) merupakan referensi visual tambahan yang tidak dibaca oleh skrip. Sebagian keluaran berupa masker, sebagian berupa panel langkah, dan sebagian berupa gambar akhir.
 
+### Latihan tambahan · Inspeksi tutup kaleng
+
+Buka [notebook inspeksi](inspeksi-tutup-kaleng/inspeksi_tutup_kaleng.ipynb) untuk mengukur lipatan bibir dan persentase noda pada tutup kaleng. Siapkan tepat tiga foto sendiri dalam format JPG, JPEG, PNG, atau WebP. Angka contoh di dalam teks berasal dari foto kalibrasi. Tabel dan grafik mengikuti foto yang kamu masukkan.
+
+- **Colab** — pilih **Runtime → Run all** lalu unggah ketiga foto sekaligus.
+- **Lokal** — setelah memasang dependensi proyek, jalankan `python -m pip install jupyterlab pandas`. Letakkan foto di samping notebook, buka `jupyter lab` dan jalankan semua sel.
+
 ## Metode segmentasi
 
 Ambang batas merupakan keluarga teknik. Otsu global dan ambang Gaussian adaptif dihitung masing-masing. Deteksi tepi, deteksi kontur, dan pembuatan masker poligon merupakan tahap berbeda, tampak dalam satu rangkaian pada `Tugas_2.py`.
@@ -151,6 +158,7 @@ segmentasi-citra-digital/
 │   └── social-preview.jpg
 ├── docs/portfolio.json        Metadata portofolio tiga bahasa
 ├── hasil/                     29 gambar keluaran asli
+├── inspeksi-tutup-kaleng/     Notebook inspeksi tutup kaleng
 ├── tests/                     Pengujian dan checksum gambar asli
 ├── *.py                       13 skrip praktikum dan utilitas
 ├── *.jpg, *.jpeg, *.png        3 citra uji serta 1 citra referensi
